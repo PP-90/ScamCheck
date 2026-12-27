@@ -2,7 +2,7 @@
 
 Community-powered real-time online payment scam checker and reporter for Android. Verify **UPI IDs**, **phone numbers**, and **bank account numbers** before you pay, inspect reported scammers, and help protect others by reporting fraud.
 
-[![Download APK](https://img.shields.io/badge/Download-ScamCheck%20v1.0%20APK%20(27%20MB)-brightgreen?style=for-the-badge&logo=android)](https://github.com/PP-90/ScamCheck/releases/download/v1.0/ScamCheck-release.apk)
+[![Download APK](https://img.shields.io/badge/Download-ScamCheck%20v1.0%20APK%20(27%20MB)-brightgreen?style=for-the-badge&logo=android)](https://github.com/PP-90/ScamCheck/raw/main/ScamCheck-release.apk)
 [![Latest Release](https://img.shields.io/github/v/release/PP-90/ScamCheck?style=for-the-badge)](https://github.com/PP-90/ScamCheck/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-7.0%2B%20(API%2024)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/PP-90/ScamCheck/releases/latest)
 
@@ -12,7 +12,7 @@ Community-powered real-time online payment scam checker and reporter for Android
 
 | File | Version | Size | Android |
 | --- | --- | --- | --- |
-| **[ScamCheck-release.apk](https://github.com/PP-90/ScamCheck/releases/download/v1.0/ScamCheck-release.apk)** | `v1.0` (`versionCode 1`) | ~27 MB (`27,630,331` bytes) | Android 7.0+ (API 24+) |
+| **[ScamCheck-release.apk](https://github.com/PP-90/ScamCheck/raw/main/ScamCheck-release.apk)** | `v1.0` (`versionCode 1`) | ~27 MB (`27,630,331` bytes) | Android 7.0+ (API 24+) |
 
 **Package Name:** `com.witer.scamcheck.app`
 
@@ -39,7 +39,7 @@ c1f41eaaa00e69c20e36b3f1d8e508990ea68fad405ebf192aaea38cbc2ad59d
 
 ## How to Install
 
-1. Download **`ScamCheck-release.apk`** from the [Releases page](https://github.com/PP-90/ScamCheck/releases/download/v1.0/ScamCheck-release.apk).
+1. Download **`ScamCheck-release.apk`** using the [direct APK link](https://github.com/PP-90/ScamCheck/raw/main/ScamCheck-release.apk).
 2. Open the downloaded file on your Android device.
 3. If prompted, allow **Install unknown apps** for your browser or file manager.
 4. Tap **Install**, then open **ScamCheck**.
