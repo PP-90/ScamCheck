@@ -24,6 +24,35 @@ c1f41eaaa00e69c20e36b3f1d8e508990ea68fad405ebf192aaea38cbc2ad59d
 
 ---
 
+## Help Build the Database — Report a Scam
+
+> **ScamCheck is only as strong as its community.** Because this is a new release, the database is still growing — **every real report you submit makes ScamCheck more useful for everyone.** Even one verified report can stop the next person from paying a scammer.
+
+If you have encountered an online payment scam (or even a suspicious UPI ID / phone number / bank account with proof), please report it inside the app:
+
+### How to Report a Scam
+
+1. Open **ScamCheck** and tap the **`Report`** button (on the **Check** or **Top** tab).
+2. **Sign in with Google** *(required only for reporting, confirming scams, or saving a watchlist — checking IDs works without sign-in)*.
+3. Fill in the scam details:
+   - **Identifier** (`UPI ID`, `Phone`, or `Bank A/C`) and optional scammer/seller name
+   - **Platform** (`Telegram`, `Instagram`, `WhatsApp`, `OLX / Market`, `Website`, `Facebook`, `Phone Call`, `Other`)
+   - **Category** (`Paid, Not Delivered`, `Fake Seller / Store`, `Investment / Crypto`, `Job / Task Scam`, `Loan / KYC Fraud`, `Ticket / Booking`, `Other Fraud`)
+   - **Amount Lost** and a short explanation *(min. 10 characters)*
+   - **UTR / Reference Number** *(optional)*
+4. Attach **2 to 4 Reference Images** (payment proof or chat screenshots — **minimum 2 required**, 3rd & 4th optional).
+   > These images are visible to everyone in **Scammer Details** — hide or crop out your own sensitive personal details (like your bank balance or home address) before uploading.
+5. *(Optional)* Turn on **`Post Anonymously`** if you want to hide your display name.
+6. Submit — your report is added to the live database so others can see the warning before paying.
+
+### Other Ways to Help
+
+- **Confirm existing reports:** If you spot a scammer you have also dealt with, open their details and confirm the report — multiple independent reports raise the risk badge (`Reported` → `High Risk` → `Critical Risk`).
+- **Share ScamCheck:** The more people use and report on ScamCheck, the bigger and more reliable the fraud database becomes.
+- **Keep reports genuine:** Only report real fraud with honest evidence — do not submit fake reports or personal disputes.
+
+---
+
 ## Key Features
 
 - **Check Before You Pay** — Search **UPI IDs**, **phone numbers**, and **bank account numbers** in real time before sending money. Legacy reports for Telegram, Instagram, WhatsApp, websites, and other IDs are also viewable.
