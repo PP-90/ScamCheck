@@ -3,12 +3,15 @@
 Community-powered real-time online payment scam checker and reporter for Android. Verify **UPI IDs**, **phone numbers**, and **bank account numbers** before you pay, inspect reported scammers, and help protect others by reporting fraud.
 
 [![Download APK](https://img.shields.io/badge/Download-ScamCheck%20v1.0%20APK%20(27%20MB)-brightgreen?style=for-the-badge&logo=android)](https://github.com/PP-90/ScamCheck/raw/main/ScamCheck-release.apk)
+[![Google Play](https://img.shields.io/badge/Google%20Play-Coming%20Soon-414141?style=for-the-badge&logo=google-play&logoColor=white)](#download)
 [![Latest Release](https://img.shields.io/github/v/release/PP-90/ScamCheck?style=for-the-badge)](https://github.com/PP-90/ScamCheck/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-7.0%2B%20(API%2024)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/PP-90/ScamCheck/releases/latest)
 
 ---
 
 ## Download
+
+> **Google Play Store — Coming Soon!** Until the Play Store listing goes live, you can download and install the official signed APK directly below.
 
 | File | Version | Size | Android |
 | --- | --- | --- | --- |
